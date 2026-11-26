@@ -31,7 +31,8 @@ ICP-ATF (Agile Team Facilitation) · ICP-FAC (Facilitation) · ICP-BAF (Business
 
 ## Side project
 **Klingt erfunden? True Stories statt Fake News** — my weekly podcast,
-which also serves as my lab for AI-assisted production.
+which also serves as my lab for AI-assisted production. The editing prompt I use
+on every episode is in [descript-podcast-prompts](https://github.com/bastianbrockmann-hub/descript-podcast-prompts).
 
 ## Let's connect
 [LinkedIn](https://www.linkedin.com/in/bastianbrockmann) · Cologne, Germany
