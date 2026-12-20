@@ -11,7 +11,9 @@ until it becomes part of everyday work.
 - **Introduced AI stem separation (Moises)** in primetime production — presented
   to ~120 colleagues; cut audio track separation from two days to one hour.
 - **Piloted a RAG-based agent** to generate provenance records for licensed footage,
-  together with rights, tech, authors and editing — review effort went from days to hours.
+  together with rights, tech, authors and editing — not taken into regular operation.
+  My learnings: bring people along early, clarify costs up front, and make sure
+  real value comes out of it.
 - **Tested further AI workflows** (Perplexity, ElevenLabs, Runway, AI-generated
   animation instead of reshoots), assessing effort, cost and team acceptance.
 
@@ -24,10 +26,23 @@ until it becomes part of everyday work.
   AI adoption and change management.
 - **n8n agents** — tool-using agents and multi-agent workflows with n8n and Groq.
 
+Details and design principles: [ai-workflow-agents](https://github.com/bastianbrockmann-hub/ai-workflow-agents)
+
+## Other things I've built
+- **[Olly the Christmas Elf – Santa is using AI](https://lnkd.in/p/eKPtCsXM)** — a 60-second
+  AI short film, made in two weeks with the help of a small team of AI agents sharing one
+  project memory. Creative decisions and quality control stayed with me.
+- **[My Professional Compass in the Age of AI](https://my-professional-compass-age-of-ai.netlify.app/)** —
+  a workshop companion website, built with a Claude agent.
+
+## Tools I work with
+Claude · Gemini · ChatGPT · Perplexity · Kling · Flow · Descript · n8n · Make
+
 ## Certifications
 INSEAD — Leading Organisations in Disruptive Times · SAFe AI-Native Value Architect ·
-SAFe AI-Native Foundations · ICP-ACC (Agile Coaching) · ICP-COA (Coaching) ·
-ICP-ATF (Agile Team Facilitation) · ICP-FAC (Facilitation) · ICP-BAF (Business Agility)
+SAFe AI-Native Foundations · ICP-ACC (Agile Coaching) · ICP-LEA (Leading with Agility) ·
+ICP-COA (Coaching) · ICP-ATF (Agile Team Facilitation) · ICP-FAC (Facilitation) ·
+ICP-BAF (Business Agility)
 
 ## Side project
 **Klingt erfunden? True Stories statt Fake News** — my weekly podcast,
