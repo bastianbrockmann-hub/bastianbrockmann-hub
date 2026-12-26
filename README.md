@@ -1,11 +1,25 @@
 # Hi, I'm Bastian
 
-**AI Adoption & Enablement · Agile Coach · AI-Native Value Architect**
+**AI Enablement & Change Communication · Agile Coach · AI-Native Value Architect**
+
+*Change works when people feel seen.*
 
 I've worked in TV production since 2006, the last 10 years at RTL, where I led
 an internal AI team as AI Ambassador at RTL NEWS. I bring together AI, people,
 change and agile coaching: finding where AI adds real value, and guiding teams
 until it becomes part of everyday work.
+
+## Featured: Olly the Christmas Elf
+[![Olly the Elf: When AI Meets Santa's Workshop](https://i.ytimg.com/vi/MmQOuMtiCy8/hqdefault.jpg)](https://www.youtube.com/watch?v=MmQOuMtiCy8)
+
+**[When AI Meets Santa's Workshop](https://www.youtube.com/watch?v=MmQOuMtiCy8)** — my AI short film about Olly,
+an elf who thinks AI can fix everything, until he meets Santa's workshop. A playful look at
+what AI adoption in organisations really takes.
+
+Made in two weeks with the help of a small team of AI agents sharing one project memory.
+Creative decisions and quality control stayed with me.
+
+[All episodes](https://www.youtube.com/playlist?list=PLVDC_kn2zR5M)
 
 ## AI adoption in practice
 - **Introduced AI stem separation (Moises)** in primetime production — presented
@@ -29,9 +43,6 @@ until it becomes part of everyday work.
 Details and design principles: [ai-workflow-agents](https://github.com/bastianbrockmann-hub/ai-workflow-agents)
 
 ## Other things I've built
-- **[Olly the Christmas Elf – Santa is using AI](https://lnkd.in/p/eKPtCsXM)** — a 60-second
-  AI short film, made in two weeks with the help of a small team of AI agents sharing one
-  project memory. Creative decisions and quality control stayed with me.
 - **[My Professional Compass in the Age of AI](https://my-professional-compass-age-of-ai.netlify.app/)** —
   a workshop companion website, built with a Claude agent.
 
@@ -42,7 +53,7 @@ Claude · Gemini · ChatGPT · Perplexity · Kling · Flow · Descript · n8n ·
 INSEAD — Leading Organisations in Disruptive Times · SAFe AI-Native Value Architect ·
 SAFe AI-Native Foundations · ICP-ACC (Agile Coaching) · ICP-LEA (Leading with Agility) ·
 ICP-COA (Coaching) · ICP-ATF (Agile Team Facilitation) · ICP-FAC (Facilitation) ·
-ICP-BAF (Business Agility)
+ICP-BAF (Business Agility) · AgileLAB Digital Leadership Program
 
 ## Side project
 **Klingt erfunden? True Stories statt Fake News** — my weekly podcast,
@@ -50,4 +61,4 @@ which also serves as my lab for AI-assisted production. The editing prompt I use
 on every episode is in [descript-podcast-prompts](https://github.com/bastianbrockmann-hub/descript-podcast-prompts).
 
 ## Let's connect
-[LinkedIn](https://www.linkedin.com/in/bastianbrockmann) · Cologne, Germany
+[LinkedIn](https://www.linkedin.com/in/bastianbrockmann) · [YouTube](https://www.youtube.com/@bastianbrockmann) · Cologne, Germany
